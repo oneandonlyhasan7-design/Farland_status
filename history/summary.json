@@ -4,28 +4,30 @@
     "url": "https://p4n3l.indevs.in/",
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-main-website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.75%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1032,
     "timeDay": 302,
     "timeWeek": 1292,
     "timeMonth": 969,
     "timeYear": 1032,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-11-28": 4
+    }
   },
   {
     "name": "FARLAND Documentation",
     "url": "https://p4n3l.indevs.in/legal",
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-documentation",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 293,
@@ -33,14 +35,16 @@
     "timeWeek": 270,
     "timeMonth": 304,
     "timeYear": 293,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-11-28": 2
+    }
   },
   {
     "name": "FARLAND Services",
     "url": "https://p4n3l.indevs.in/services/",
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-services",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
