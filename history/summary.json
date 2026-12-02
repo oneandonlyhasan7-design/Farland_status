@@ -5,20 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-main-website",
     "status": "down",
-    "uptime": "99.25%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "87.24%",
-    "uptimeMonth": "97.06%",
-    "uptimeYear": "99.25%",
+    "uptime": "98.90%",
+    "uptimeDay": "58.15%",
+    "uptimeWeek": "81.26%",
+    "uptimeMonth": "95.69%",
+    "uptimeYear": "98.90%",
     "time": 1233,
-    "timeDay": 12285,
-    "timeWeek": 4296,
+    "timeDay": 0,
+    "timeWeek": 4642,
     "timeMonth": 1924,
     "timeYear": 1233,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
       "2026-11-28": 212,
-      "2026-12-02": 0
+      "2026-12-02": 603
     }
   },
   {
@@ -33,8 +33,8 @@
     "uptimeMonth": "97.07%",
     "uptimeYear": "99.25%",
     "time": 633,
-    "timeDay": 21851,
-    "timeWeek": 6066,
+    "timeDay": 0,
+    "timeWeek": 7020,
     "timeMonth": 1703,
     "timeYear": 633,
     "dailyMinutesDown": {
@@ -54,8 +54,8 @@
     "uptimeMonth": "97.07%",
     "uptimeYear": "99.25%",
     "time": 256,
-    "timeDay": 12889,
-    "timeWeek": 1941,
+    "timeDay": 0,
+    "timeWeek": 2237,
     "timeMonth": 600,
     "timeYear": 256,
     "dailyMinutesDown": {
@@ -75,8 +75,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 392,
-    "timeDay": 220,
-    "timeWeek": 316,
+    "timeDay": 0,
+    "timeWeek": 302,
     "timeMonth": 311,
     "timeYear": 392,
     "dailyMinutesDown": {}
