@@ -5,21 +5,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-main-website",
     "status": "down",
-    "uptime": "98.76%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "78.55%",
-    "uptimeMonth": "95.07%",
-    "uptimeYear": "98.76%",
+    "uptime": "98.58%",
+    "uptimeDay": "77.65%",
+    "uptimeWeek": "75.37%",
+    "uptimeMonth": "94.33%",
+    "uptimeYear": "98.58%",
     "time": 1369,
     "timeDay": 6451,
-    "timeWeek": 6609,
+    "timeWeek": 7689,
     "timeMonth": 2489,
     "timeYear": 1369,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
       "2026-11-28": 212,
       "2026-12-02": 875,
-      "2026-12-04": 1
+      "2026-12-04": 322
     }
   },
   {
@@ -28,20 +28,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/p4n3l.indevs.in.ico",
     "slug": "farland-documentation",
     "status": "down",
-    "uptime": "99.26%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "87.26%",
-    "uptimeMonth": "97.07%",
-    "uptimeYear": "99.26%",
+    "uptime": "99.08%",
+    "uptimeDay": "77.68%",
+    "uptimeWeek": "84.07%",
+    "uptimeMonth": "96.33%",
+    "uptimeYear": "99.08%",
     "time": 629,
     "timeDay": 204,
-    "timeWeek": 6085,
+    "timeWeek": 7066,
     "timeMonth": 1707,
     "timeYear": 629,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
       "2026-11-28": 210,
-      "2026-12-04": 0
+      "2026-12-04": 321
     }
   },
   {
@@ -57,7 +57,7 @@
     "uptimeYear": "99.26%",
     "time": 258,
     "timeDay": 544,
-    "timeWeek": 1999,
+    "timeWeek": 2321,
     "timeMonth": 612,
     "timeYear": 258,
     "dailyMinutesDown": {
@@ -78,7 +78,7 @@
     "uptimeYear": "100.00%",
     "time": 389,
     "timeDay": 163,
-    "timeWeek": 266,
+    "timeWeek": 253,
     "timeMonth": 294,
     "timeYear": 389,
     "dailyMinutesDown": {}
