@@ -13,7 +13,7 @@
     "time": 1261,
     "timeDay": 134,
     "timeWeek": 571,
-    "timeMonth": 1737,
+    "timeMonth": 2140,
     "timeYear": 1261,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
@@ -36,7 +36,7 @@
     "time": 565,
     "timeDay": 226,
     "timeWeek": 279,
-    "timeMonth": 1006,
+    "timeMonth": 1595,
     "timeYear": 565,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
@@ -58,7 +58,7 @@
     "time": 237,
     "timeDay": 79,
     "timeWeek": 147,
-    "timeMonth": 583,
+    "timeMonth": 567,
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-11-29": 1074,
@@ -79,7 +79,7 @@
     "time": 370,
     "timeDay": 213,
     "timeWeek": 237,
-    "timeMonth": 278,
+    "timeMonth": 276,
     "timeYear": 370,
     "dailyMinutesDown": {}
   }
